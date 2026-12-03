@@ -11,4 +11,22 @@ urlpatterns = [
         views.course_details,
         name='course_details'
     ),
+
+    path(
+        'courses/<int:course_id>/exam/',
+        views.take_exam,
+        name='take_exam'
+    ),
+
+    path(
+        'courses/<int:course_id>/submit/',
+        views.submit,
+        name='submit'
+    ),
+
+    path(
+        'exam-result/<int:submission_id>/',
+        views.show_exam_result,
+        name='show_exam_result'
+    ),
 ]
